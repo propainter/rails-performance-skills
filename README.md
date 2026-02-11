@@ -1,4 +1,4 @@
-# Rails Performance Optimization Skills
+# System Performance Optimization Skills
 
 A collection of Claude Code skills for optimizing Rails application performance, based on production-tested strategies for achieving 99.9% SLO attainment and cost-effective scaling.
 
@@ -7,13 +7,13 @@ A collection of Claude Code skills for optimizing Rails application performance,
 Add this marketplace to your Claude Code:
 
 ```bash
-/plugin marketplace add propainter/rails-performance-skills
+/plugin marketplace add propainter/system-performance-skills
 ```
 
 Install the skill:
 
 ```bash
-/plugin install rails-performance-v1@rails-performance-skills
+/plugin install rails-performance-v1@system-performance-skills
 ```
 
 ## Available Skills
